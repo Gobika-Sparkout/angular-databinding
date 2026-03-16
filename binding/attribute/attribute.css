@@ -1,0 +1,12 @@
+.highlight{
+    background:salmon;
+    text-align: center;
+}
+.active{
+  color:green;
+  font-weight: 400;
+}
+.error{
+    color:red;
+    font-weight: 300;
+}

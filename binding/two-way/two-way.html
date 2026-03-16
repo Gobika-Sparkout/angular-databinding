@@ -1,0 +1,15 @@
+<input [(ngModel)]="name">
+<p>hello, {{name}}</p>
+<input type="number" [(ngModel)]="age">
+<p>your age is : {{age}}</p>
+<p><input type="checkbox" [(ngModel)]="isSubscribe">Subscribe status : {{isSubscribe}}</p>
+<button (click)="changename()">Change Name</button>
+<p>{{names}}</p>
+<label>
+<select (change)="changecolor($event)">
+    <option value="Red">Red</option>
+    <option value="purple">purple</option>
+    <option value="salmon">salmon</option>
+</select>
+</label>
+<p>Select color : {{color}}</p>

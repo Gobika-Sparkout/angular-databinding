@@ -1,0 +1,5 @@
+<p>{{title}}</p>
+<input [value]="username" [readonly]="isReadOnly"><br><br/>
+<button [style.background]="buttoncolor">Submit</button><br/><br/>
+<button (click) = showmessage()>Click me</button><br/><br/>
+<input (keyup)="logInput($event.target.value)"  placeholder="type here..."><br><br/>
